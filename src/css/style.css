@@ -1,0 +1,29 @@
+.slider {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.slider__input {
+  width: 100%;
+}
+
+.slider__image {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+}
+/* №2 */
+#box {
+  width: 50px;
+  height: 50px;
+  background-color: red;
+  position: absolute;
+  transition-property: left, top;
+  transition-duration: 0.5s;
+}
+.container {
+  background-color: aqua;
+  height: 100px;
+  position: relative;
+  overflow: hidden;
+}
